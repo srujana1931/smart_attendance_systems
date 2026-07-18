@@ -1,0 +1,112 @@
+.dashboard-container{
+
+    padding:20px;
+
+}
+
+
+
+.welcome-box{
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.dashboard-cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:20px;
+
+}
+
+
+
+.dash-card{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+
+
+.dash-card h1{
+
+    color:#2563eb;
+
+}
+
+
+
+.dashboard-section{
+
+    background:white;
+
+    padding:25px;
+
+    margin-top:30px;
+
+    border-radius:15px;
+
+}
+
+
+
+.dashboard-section table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+
+
+.dashboard-section th,
+.dashboard-section td{
+
+    padding:15px;
+
+    border-bottom:1px solid #ddd;
+
+    text-align:center;
+
+}
+
+
+
+.activity{
+
+    list-style:none;
+
+    padding:0;
+
+}
+
+
+
+.activity li{
+
+    padding:15px;
+
+    border-bottom:1px solid #ddd;
+
+}

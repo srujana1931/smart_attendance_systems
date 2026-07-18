@@ -1,0 +1,45 @@
+.attendance-form{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:15px;
+margin:25px 0;
+}
+
+.attendance-form input,
+.attendance-form select{
+padding:12px;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+.attendance-form button{
+background:#2563EB;
+color:white;
+border:none;
+border-radius:8px;
+padding:12px;
+cursor:pointer;
+}
+
+.attendance-form button:hover{
+background:#1D4ED8;
+}
+
+table{
+width:100%;
+background:white;
+border-collapse:collapse;
+margin-top:25px;
+}
+
+th{
+background:#2563EB;
+color:white;
+padding:14px;
+}
+
+td{
+padding:14px;
+text-align:center;
+border-bottom:1px solid #ddd;
+}

@@ -1,0 +1,242 @@
+body{
+
+    margin:0;
+
+    font-family:"Segoe UI",sans-serif;
+
+}
+
+
+
+.login-page{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(
+        135deg,
+        #1e3a8a,
+        #2563eb,
+        #60a5fa
+    );
+
+}
+
+
+
+.login-card{
+
+
+    width:380px;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:
+    0 20px 40px rgba(0,0,0,0.25);
+
+
+}
+
+
+
+.logo{
+
+
+    width:80px;
+
+    height:80px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:40px;
+
+    margin:auto;
+
+    margin-bottom:20px;
+
+
+}
+
+
+
+.login-card h1{
+
+
+    color:#1e3a8a;
+
+    font-size:28px;
+
+    margin-bottom:10px;
+
+
+}
+
+
+
+.login-card p{
+
+
+    color:#64748b;
+
+    margin-bottom:30px;
+
+    font-size:18px;
+
+
+}
+
+
+
+
+.input-box{
+
+
+    margin-bottom:20px;
+
+
+}
+
+
+
+.input-box input{
+
+
+    width:100%;
+
+    padding:14px;
+
+    border-radius:10px;
+
+    border:1px solid #cbd5e1;
+
+    font-size:15px;
+
+    box-sizing:border-box;
+
+
+}
+
+
+
+.input-box input:focus{
+
+
+    outline:none;
+
+    border-color:#2563eb;
+
+}
+
+
+
+
+.password{
+
+    position:relative;
+
+}
+
+
+
+.password span{
+
+
+    position:absolute;
+
+    right:15px;
+
+    top:13px;
+
+    cursor:pointer;
+
+}
+
+
+
+
+.error{
+
+
+    background:#fee2e2;
+
+    color:#dc2626;
+
+    padding:10px;
+
+    border-radius:8px;
+
+    margin-bottom:15px;
+
+}
+
+
+
+.login-card button{
+
+
+    width:100%;
+
+    padding:14px;
+
+    background:#2563eb;
+
+    border:none;
+
+    color:white;
+
+    border-radius:10px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+
+}
+
+
+
+.login-card button:hover{
+
+
+    background:#1d4ed8;
+
+
+}
+
+
+
+
+.login-card h5{
+
+
+    margin-top:25px;
+
+    color:#64748b;
+
+    font-weight:normal;
+
+
+}

@@ -1,0 +1,27 @@
+.report-table {
+  margin-top: 30px;
+}
+
+.report-table h2 {
+  margin-bottom: 15px;
+  color: #1E3A8A;
+}
+
+.report-table table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 5px 15px rgba(0,0,0,.1);
+}
+
+.report-table th {
+  background: #2563EB;
+  color: white;
+  padding: 14px;
+}
+
+.report-table td {
+  padding: 14px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}

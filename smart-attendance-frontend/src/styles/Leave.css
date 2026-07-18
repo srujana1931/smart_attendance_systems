@@ -1,0 +1,120 @@
+.leave-form {
+
+background:white;
+
+padding:30px;
+
+border-radius:15px;
+
+width:600px;
+
+box-shadow:
+0 8px 20px rgba(0,0,0,0.08);
+
+}
+
+
+
+.leave-form input,
+.leave-form select,
+.leave-form textarea {
+
+
+width:100%;
+
+padding:12px;
+
+margin-bottom:15px;
+
+border-radius:8px;
+
+border:1px solid #CBD5E1;
+
+font-size:15px;
+
+}
+
+
+
+.leave-form button {
+
+
+width:100%;
+
+background:#2563EB;
+
+color:white;
+
+border:none;
+
+padding:13px;
+
+border-radius:8px;
+
+font-size:16px;
+
+cursor:pointer;
+
+
+}
+
+
+
+.leave-form button:hover {
+
+background:#1D4ED8;
+
+}
+
+
+
+table {
+
+
+width:100%;
+
+margin-top:30px;
+
+background:white;
+
+border-radius:12px;
+
+overflow:hidden;
+
+box-shadow:
+0 8px 20px rgba(0,0,0,0.08);
+
+
+}
+
+
+
+th {
+
+background:#2563EB;
+
+color:white;
+
+padding:15px;
+
+}
+
+
+
+td {
+
+padding:14px;
+
+text-align:center;
+
+border-bottom:1px solid #E5E7EB;
+
+}
+
+
+
+tr:hover {
+
+background:#F1F5F9;
+
+}
